@@ -1,0 +1,67 @@
+name: groxpress
+description: "GroXpress - Mobile Self Checkout App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Firebase (keep if you still use it elsewhere)
+  firebase_core: ^4.4.0
+  firebase_auth: ^6.1.4
+  cloud_firestore: ^6.1.2
+
+  # UI / Utils
+  google_fonts: ^8.0.2
+  flutter_svg: ^2.2.3
+  qr_flutter: ^4.1.0
+
+  # API
+  http: ^1.2.2
+
+  # Local auth storage
+  shared_preferences: ^2.2.3
+
+  mobile_scanner: ^6.0.2
+
+  image_picker: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.3
+
+  flutter_lints: ^6.0.0
+  flutter_native_splash: ^2.4.7
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: assets/images/groxpress_logo.png
+
+  android_12:
+    color: "#FFFFFF"
+    image: assets/images/groxpress_logo.png
+
+  fullscreen: true
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  adaptive_icon_background: "#13B96B"
+  adaptive_icon_foreground: "assets/images/app_icon.png"
+
+
